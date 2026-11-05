@@ -53,6 +53,7 @@
 
 | 镜像版本  | 镜像名称         |
 |:--------- | :---------------- |
+| Debian 13 | Debian 13.7 64位 |
 | Debian 12 | Debian 12.7 64位 |
 | Debian 11 | Debian 11.7 64位 |
 | Debian 10 | Debian 10.0 64位 |

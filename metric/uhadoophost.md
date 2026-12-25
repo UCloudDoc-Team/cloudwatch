@@ -67,3 +67,100 @@
 | 托管Hadoop集群节点 | uhadoophost | uhadoophost_hbase_increment_p99_time                 | 99%Increment请求时延                 | ms  |    |
 | 托管Hadoop集群节点 | uhadoophost | uhadoophost_hbase_region_server_append_time_p99_time | 99%Append请求时延                    | ms  |    |
 | 托管Hadoop集群节点 | uhadoophost | uhadoophost_hbase_region_server_delete_time_p99_time | 99%Delete请求时延                    | ms  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_fe_status                                | FE节点状态                               | 无单位 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_fe_jvm_thread_count                      | FE当前线程数                             | 个  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_fe_jvm_thread_peak_count                 | 峰值线程数                               | 个  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_fe_jvm_non_heap_size_bytes_used          | FE非堆内存已使用字节数                   | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_fe_jvm_non_heap_size_bytes_committed     | FE非堆内存已提交字节数                   | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_fe_jvm_heap_size_bytes_max               | FE堆内存最大字节数                       | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_fe_jvm_heap_size_bytes_committed         | FE堆内存已提交字节数                     | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_fe_jvm_heap_size_bytes_used              | FE堆内存已使用字节数                     | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_load_add                    | FE新增加载任务数                         | 次  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_routine_load_paused         | FE暂停的例行加载任务数                   | 次  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_load_finished               | FE完成的加载任务数                       | 次  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_edit_log_write              | FEEdit日志写入次数                       | 次  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_edit_log_read               | FEEdit日志读取次数                       | 次  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_edit_log_size_bytes         | FEEdit日志大小                           | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_latency_ms_count      | FE查询延迟统计次数                       | 个/min |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_latency_ms_sum        | FE查询延迟总和                           | 毫秒 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_latency_ms_p99        | FE99%分位查询延迟                        | 毫秒 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_latency_ms_p95        | FE95%分位查询延迟                        | 毫秒 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_latency_ms_p999       | FE99.9%分位查询延迟                      | 毫秒 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_latency_ms_p90        | FE90%分位查询延迟                        | 毫秒 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_qps                         | FE每秒查询数                             | 个/s |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_image_write                 | FE镜像写入次数                           | 次  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_timeout_rate          | FE查询超时率                             | %   |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_success               | FE成功查询数                             | 个/min |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_slow_query                  | FE慢查询数                               | 个/min |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_err                   | FE查询错误数                             | 个/min |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_connection_total            | FE总连接数                               | 个  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_status                      | BE节点状态                               | 无单位 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_update_rowset_commit_request_failed | BERowset提交请求失败次数                 | 个/min |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_writable_blocks_total       | BE可写块总数                             | 个  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_network_send_packets_eth0   | BE网络发送数据包数                       | 个/min |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_network_receive_packets     | BE网络接收数据包数                       | 个/min |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_network_send_bytes          | BE网络发送字节数                         | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_network_receive_bytes       | BE网络接收字节数                         | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_jemalloc_allocated_bytes    | BEJemalloc分配的内存量                   | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_load_rows                   | BE加载行数                               | 无单位 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_load_bytes                  | BE加载字节数                             | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_fd_num_used                 | BE已使用的文件描述符数                   | 个  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_process_fd_num_used         | BE进程使用的文件描述符数                 | 个  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_disks_avail_capacity        | BE磁盘可用容量                           | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_disks_data_used_capacity    | BE节点已使用磁盘容量                     | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_disk_bytes_written          | BE节点磁盘写入字节数                     | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_disk_bytes_read             | BE节点磁盘读取字节数                     | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_max_disk_io_util_percent    | BE最大磁盘IO利用率                       | %   |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_bytes_read_total            | BE总读取字节数                           | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_bytes_written_total         | BE总写字节数                             | Byte |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_engine_requests_cumulative_compaction_total | BE累积compaction总请求数                 | 个  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_engine_requests_clone_total | BE克隆总请求数                           | 个  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_engine_requests_schema_change_total | BESchema变更总请求数                     | 个  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_tablet_update_max_compaction_score | BEUpdateCompaction最高分数               | 无单位 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_tablet_cumulative_max_compaction_score | BECumulativeCompaction最高分数           | 无单位 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_tablet_base_max_compaction_score | BEBaseCompaction最高分数                 | 无单位 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_fe_leader_status                         | FE节点leader状态                         | 无单位 |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_be_service_start_time_seconds  | StarRocksBE服务启动时间                  | 秒  |    |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_err_rate              | FE 查询错误率                            | %   | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_latency_avg           | FE 查询平均延迟                          | 毫秒 | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_jvm_young_gc_count          | FE Young GC 次数                         | 次/s | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_query_total                 | FE 查询总数                              | 个/s | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_jvm_young_gc_time           | FE Young GC 耗时                         | 毫秒 | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_jvm_old_used_bytes          | FE 老年代已使用                          | Byte | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_jvm_old_gc_time             | FE Old GC 耗时                           | 毫秒 | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_jvm_old_gc_count            | FE Old GC 次数                           | 次/s | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_jvm_old_used_ratio          | FE 老年代使用率                          | %   | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_heap_used_ratio             | FE 堆内存使用率                          | %   | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_txn_begin                   | FE 事务开始数                            | 个/s | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_insert_load_duration        | FE Insert Load 耗时                      | 毫秒 | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_insert_load_success         | FE Insert Load 成功数                    | 个/s | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_insert_load_failed          | FE Insert Load 失败数                    | 个/s | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_txn_success                 | FE 事务成功数                            | 个/s | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_txn_failed                  | FE 事务失败数                            | 个/s | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_fe_txn_reject                  | FE 事务拒绝数                            | 个/s | 适用于 StarRocks FE 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_load_rows                   | CN 导入数据行数                          | 行/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_scan_bytes                  | CN 扫描数据量                            | Bytes/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_load_bytes                  | CN 导入数据量                            | Bytes/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_stream_load_avg_duration    | CN Stream Load 平均耗时                  | 毫秒 | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_stream_load_bytes           | CN Stream Load 导入数据量                | Bytes/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_stream_load_duration        | CN Stream Load 累计耗时                  | 毫秒 | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_stream_load_requests        | CN Stream Load 请求数                    | 个/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_scan_rows                   | CN 扫描数据行数                          | 行/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_writable_blocks_total       | CN 可写块总数                            | 个  | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_fd_num_used                 | CN 已使用文件描述符数                    | 个  | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_update_rowset_commit_request_failed | CN Rowset 提交请求失败数                 | 个/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_jemalloc_allocated_bytes    | CN Jemalloc 分配内存                     | Byte | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_stream_load_rows            | CN Stream Load 导入行数                  | 行/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_disks_avail_capacity        | CN 磁盘可用容量                          | Byte | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_max_disk_io_util_percent    | CN 最大磁盘 IO 利用率                    | %   | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_disk_bytes_written          | CN 磁盘写入字节数                        | Bytes/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_process_fd_num_used         | CN 进程使用文件描述符数                  | 个  | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_disks_data_used_capacity    | CN 磁盘已用数据容量                      | Byte | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_bytes_written_total         | CN 总写入字节数                          | Bytes/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_engine_requests_schema_change_total | CN Schema Change 请求数                  | 个/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_bytes_read_total            | CN 总读取字节数                          | Bytes/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_engine_requests_clone_total | CN Clone 请求数                          | 个/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_engine_requests_cumulative_compaction_total | CN Cumulative Compaction 请求数          | 个/s | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_tablet_cumulative_max_compaction_score | CN Cumulative Compaction 最高分          | 个  | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_tablet_base_max_compaction_score | CN Base Compaction 最高分                | 个  | 适用于 StarRocks CN 节点。 |
+| 托管Hadoop集群节点 | uhadoophost | uhadoophost_starrocks_cn_tablet_update_max_compaction_score | CN Update Compaction 最高分              | 个  | 适用于 StarRocks CN 节点。 |

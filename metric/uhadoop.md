@@ -43,3 +43,15 @@
 |托管Hadoop集群|uhadoop|uhadoop_hbasenum_live_region_servers|正常的RegionServer数|个| |
 |托管Hadoop集群|uhadoop|uhadoop_hbasenum_dead_region_servers|异常的RegionServer数|个| |
 |托管Hadoop集群|uhadoop|uhadoop_hbasecluster_requests|集群读写请求个数|个| |
+|托管Hadoop集群|uhadoop|uhadoop_hbase_total_region_count|集群Region总数|个| |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_sql_liveness|StarRocks集群SQL连通性检测|无单位| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_load_rows|集群导入数据行数|行/s| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_scan_rows|集群扫描数据行数|行/s| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_stream_load_requests|集群 Stream Load 请求量|个/s| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_load_bytes|集群导入数据量|Bytes/s| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_scan_bytes|集群扫描数据量|Bytes/s| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_txn_failed|集群事务失败数量|个/s| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_txn_reject|集群事务拒绝数量|个/s| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_stream_load_bytes|集群 Stream Load 导入数据量|Bytes/s| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_query_total|集群 QPS|个/s| 适用于 StarRocks 集群。 |
+|托管Hadoop集群|uhadoop|uhadoop_starrocks_cluster_query_err|集群 Query 错误数量|个/s| 适用于 StarRocks 集群。 |

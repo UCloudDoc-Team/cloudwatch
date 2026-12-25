@@ -38,3 +38,4 @@
 |分布式NewSQL数据库TiDB|tidb|tidb_tiflash_mem_usage|TiFlash内存使用量|Byte| |
 |分布式NewSQL数据库TiDB|tidb|tidb_tiflash_storage_size|TiFlash数据量|Byte| |
 |分布式NewSQL数据库TiDB|tidb|tidb_connection_usage|连接数使用率|%| |
+|分布式NewSQL数据库TiDB|tidb|tidb_qps_detail|QPS详情|次/s| |

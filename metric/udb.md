@@ -30,10 +30,6 @@
 | 云数据库     | udb          | udb_tps                                 | 事务数每秒                   | 次/s    |      |
 | 云数据库     | udb          | udb_connection_max_flag                 | 连接数是否打满               |         |      |
 | 云数据库     | udb          | udb_ha_slave_disk_usage                 | 高可用备库磁盘使用率         | %       |      |
-| 云数据库     | udb          | udb_rwproxy_qps                         | 读写分离QPS                  | 次/s    |      |
-| 云数据库     | udb          | udb_rwproxy_connection_count            | 读写分离连接数               | 个/min  |      |
-| 云数据库     | udb          | udb_rwproxy_memory                      | 读写分离内存使用率           | %       |      |
-| 云数据库     | udb          | udb_rwproxy_cpu                         | 读写分离CPU使用率            | %       |      |
 | 云数据库     | udb          | udb_ha_health_state                     | 高可用状态                   |         |      |
 | 云数据库     | udb          | udb_ha_sync_delay                       | 高可用主备数据同步延时       | 秒      |      |
 | 云数据库     | udb          | udb_db_active_memory_ratio              | 活跃内存占比                 | %       |      |
@@ -74,3 +70,5 @@
 | 云数据库     | udb          | udb_dbspaceusage                        | 磁盘使用率                   | %       |      |
 | 云数据库     | udb          | udb_mysql_active_conns                  | MySQL活跃连接数              | 个      |      |
 | 云数据库     | udb          | udb_mysql_connection_usage              | MySQL连接数使用率            | %       |      |
+| 云数据库     | udb          | udb_mysql_innodb_max_transaction_age_seconds | InnoDB最大事务持续时间       | 秒      |      |
+| 云数据库     | udb          | udb_mysql_active_trx_total_time         | 活跃事务累计持续时间         | 秒      |      |

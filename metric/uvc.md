@@ -2,8 +2,11 @@
 
 | 产品中文名称 | 产品唯一标识 | 指标唯一标识         | 指标中文名             | 单位 | 备注 |
 | ------------ | ------------ | -------------------- | ---------------------- | ---- | ---- |
-| 虚拟通道     | uvc          | ulb_ulb4_vserver_cps | 新建连接数             | 个/s |      |
-| 虚拟通道     | uvc          | uvc_in_bw            | 虚拟通道入云带宽       | bps  |      |
-| 虚拟通道     | uvc          | uvc_out_bw           | 虚拟通道出云带宽       | bps  |      |
-| 虚拟通道     | uvc          | uvc_in_bwutil        | 虚拟通道入云带宽使用率 | %    |      |
-| 虚拟通道     | uvc          | uvc_out_bwutil       | 虚拟通道出云带宽使用率 | %    |      |
+| 虚拟通道     | uvc          | uvc_in_bw            | 虚拟通道入向带宽       | bps  |      |
+| 虚拟通道     | uvc          | uvc_out_bw           | 虚拟通道出向带宽       | bps  |      |
+| 虚拟通道     | uvc          | uvc_in_bwutil        | 虚拟通道入向带宽使用率 | %    |      |
+| 虚拟通道     | uvc          | uvc_out_bwutil       | 虚拟通道出向带宽使用率 | %    |      |
+| 虚拟通道     | uvc          | uvc_out_pps          | 虚拟通道出向包量       | 个/s |      |
+| 虚拟通道     | uvc          | uvc_out_pkgdiscards  | 虚拟通道出向丢包数     | 个/s |      |
+| 虚拟通道     | uvc          | uvc_in_pps           | 虚拟通道入向包量       | 个/s |      |
+| 虚拟通道     | uvc          | uvc_in_pkgdiscards   | 虚拟通道入向丢包数     | 个/s |      |

@@ -3,7 +3,7 @@
 | 产品中文名称   | 产品唯一标识 | 指标唯一标识                         | 指标中文名称           | 单位   | 备注 |
 |----------|--------|--------------------------------|------------------|------|----|
 | 主备版Redis | uredis | uredis_used_memory             | 内存使用量            | KB   |    |
-| 主备版Redis | uredis | uredis_connected_clients       | 链接数量             | 个    |    |
+| 主备版Redis | uredis | uredis_connected_clients       | 连接数量             | 个    |    |
 | 主备版Redis | uredis | uredis_qps                     | QPS              | 次/s  |    |
 | 主备版Redis | uredis | uredis_expired_keys            | 过期keys           | 个    |    |
 | 主备版Redis | uredis | uredis_total_keys              | 实例Key数量          | 个    |    |
@@ -36,3 +36,5 @@
 | 主备版Redis | uredis | uredis_miss_per_sec            | 每秒miss率          | %    |    |
 | 主备版Redis | uredis | uredis_client_outputbuf_slave  | 从库客户端输出buf大小     | KB   |    |
 | 主备版Redis | uredis | uredis_client_outputbuf_normal | 普通客户端输出buf大小     | KB   |    |
+| 主备版Redis | uredis | uredis_bandwidth_used_ratio    | 带宽使用率            | %    |    |
+| 主备版Redis | uredis | uredis_failover_status         | 主备Redis容灾切换状态 | bool |    |

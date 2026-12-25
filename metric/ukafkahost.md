@@ -44,3 +44,5 @@
 |Kafka消息队列节点|ukafkahost|ukafkahost_isr_shrinks_per_sec|ISR收缩速率|个/s| |
 |Kafka消息队列节点|ukafkahost|ukafkahost_active_controller_count|管理节点个数|个| |
 |Kafka消息队列节点|ukafkahost|ukafkahost_offline_partitions_count|离线分区总数|个| |
+|Kafka消息队列节点|ukafkahost|ukafkahost_net_in_flow_percent|网卡入带宽使用率|%| |
+|Kafka消息队列节点|ukafkahost|ukafkahost_net_out_flow_percent|网卡出带宽使用率|%| |

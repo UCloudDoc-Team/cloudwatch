@@ -41,3 +41,4 @@
 |云数据库 UDB PostgreSQL|upgsql|udb_standby_memory_usage|高可用备库内存使用率|%| |
 |云数据库 UDB PostgreSQL|upgsql|udb_standby_io_wait|高可用备库磁盘IO响应时间|ms| |
 |云数据库 UDB PostgreSQL|upgsql|udb_standby_io_usage|高可用备库IO利用率|%| |
+|云数据库 UDB PostgreSQL|upgsql|udb_ha_failover|容灾记录|次| |

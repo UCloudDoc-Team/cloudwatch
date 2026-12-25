@@ -10,3 +10,4 @@
 |网络型负载均衡|nlb|nlb_acc_out_traffic|客户端到实例出流量|bit| |
 |网络型负载均衡|nlb|nlb_out_traffic|客户端到实例的出带宽|bps| |
 |网络型负载均衡|nlb|nlb_in_traffic|客户端到实例的入带宽|bps| |
+|网络型负载均衡|nlb|nlb_aborted_new_connection|实例新建连接失败数|个/s| |

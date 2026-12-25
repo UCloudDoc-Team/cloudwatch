@@ -11,6 +11,3 @@
 |堡垒机|uaudithost|uhost_net_out_flow|网卡出带宽|bps| |
 |堡垒机|uaudithost|uhost_net_in_packets|网卡入包量|个/s| |
 |堡垒机|uaudithost|uhost_net_out_packets|网卡出包量|个/s| |
-|堡垒机|uaudithost|cloudwatch_memory_usage|内存使用率|%| |
-|堡垒机|uaudithost|cloudwatch_data_disk_used_per|数据盘使用率|%| |
-|堡垒机|uaudithost|cloudwatch_sys_disk_used_per|系统盘使用率|%| |

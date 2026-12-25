@@ -47,3 +47,5 @@
 |云数据库 UDB MongoDB|umongodbmember|udb_mongodb_current_queue_readers|globalLock当前等待读队列长度|个| |
 |云数据库 UDB MongoDB|umongodbmember|udb_mongodb_current_queue_writers|globalLock当前等待写队列长度|个| |
 |云数据库 UDB MongoDB|umongodbmember|udb_io_utilization_ratio|IO利用率|%| |
+|云数据库 UDB MongoDB|umongodbmember|udb_mongodb_network_in_bytes|MongoDB网络入流量|Bytes/s| |
+|云数据库 UDB MongoDB|umongodbmember|udb_mongodb_network_out_bytes|MongoDB网络出流量|Bytes/s| |

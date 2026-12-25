@@ -11,3 +11,4 @@
 |NLB监听器|nls|nls_out_traffic|监听器到客户端的出带宽|bps| |
 |NLB监听器|nls|nls_in_traffic|客户端到监听器的入带宽|bps| |
 |NLB监听器|nls|nls_unhealth_rs_count|健康检查异常数|个| |
+|NLB监听器|nls|nls_aborted_new_connection|监听器新建连接失败数|个/s| |

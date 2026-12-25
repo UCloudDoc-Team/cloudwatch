@@ -22,3 +22,17 @@
 | 对象存储   | us3    | us3_ufile_bucket_total_upload         | 总上传次数      | 次    |    |
 | 对象存储   | us3    | us3_ufile_bucket_total_download       | 总下载次数      | 次    |    |
 | 对象存储   | us3    | us3_ufile_bucket_total_delete         | 总删除次数      | 次    |    |
+| 对象存储   | us3    | us3_bucket_download_flow_ia           | 低频外网下载流量 | Byte  |    |
+| 对象存储   | us3    | us3_bucket_upload_flow_ia             | 低频外网上传流量 | Byte  |    |
+| 对象存储   | us3    | us3_up_inner_flow_ia                  | 低频内网上传流量 | Byte  |    |
+| 对象存储   | us3    | us3_down_inner_flow_ia                | 低频内网下载流量 | Byte  |    |
+| 对象存储   | us3    | us3_bucket_total_upload_ia            | 低频总上传数 | 次    |    |
+| 对象存储   | us3    | us3_bucket_total_download_ia          | 低频总下载数 | 次    |    |
+| 对象存储   | us3    | us3_bucket_total_delete_ia            | 低频总删除数 | 次    |    |
+| 对象存储   | us3    | us3_bucket_download_flow_acs          | 归档外网下载流量 | Byte  |    |
+| 对象存储   | us3    | us3_bucket_upload_flow_acs            | 归档外网上传流量 | Byte  |    |
+| 对象存储   | us3    | us3_up_inner_flow_acs                 | 归档内网上传流量 | Byte  |    |
+| 对象存储   | us3    | us3_down_inner_flow_acs               | 归档内网下载流量 | Byte  |    |
+| 对象存储   | us3    | us3_bucket_total_upload_acs           | 归档总上传数 | 次    |    |
+| 对象存储   | us3    | us3_bucket_total_download_acs         | 归档总下载数 | 次    |    |
+| 对象存储   | us3    | us3_bucket_total_delete_acs           | 归档总删除数 | 次    |    |

@@ -16,3 +16,9 @@
 |ES集群|ues|ues_os_load1|1分钟负载|无单位| |
 |ES集群|ues|ues_disk_read_count|硬盘读iops|次| |
 |ES集群|ues|ues_disk_write_count|硬盘写iops|次| |
+|ES集群|ues|ues_index_store_size_bytes|索引存储容量|Byte| |
+|ES集群|ues|ues_index_query_latency|索引查询延迟|毫秒/次| |
+|ES集群|ues|ues_index_indexing_latency|索引写入延迟|毫秒/次| |
+|ES集群|ues|ues_index_query_count_rate|索引查询速度|次/s| |
+|ES集群|ues|ues_index_indexing_count_rate|索引写入速度|次/s| |
+|ES集群|ues|ues_index_merges_count|段合并次数|次| |
